@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HARKI PHONE</title>
+    <style>
+        :root { --gold: #d4af37; --bg: #000000; --card-bg: #0a0a0a; --red: #ff4444; }
+        body { background: var(--bg); color: white; font-family: sans-serif; padding: 10px; margin: 0; }
+        .header { border: 2px solid var(--gold); border-radius: 15px; padding: 10px; text-align: center; margin-bottom: 15px; }
+        .header h1 { color: var(--gold); margin: 0; font-size: 24px; }
+        .section { background: var(--card-bg); border: 1px solid #222; border-radius: 15px; padding: 12px; margin-bottom: 15px; }
+        .section-title { display: flex; align-items: center; justify-content: flex-end; color: #888; margin-bottom: 8px; font-size: 14px; }
+        input, select { width: 100%; padding: 10px; margin: 5px 0; border-radius: 8px; border: 1px solid #333; background: #000; color: white; box-sizing: border-box; text-align: right; font-size: 14px; }
+        button { width: 100%; padding: 12px; border-radius: 10px; border: none; font-weight: bold; cursor: pointer; margin-top: 5px; font-size: 14px; }
+        .btn-gold { background: var(--gold); color: black; }
+        .btn-purple { background: #8e44ad; color: white; }
+        .btn-green { background: #1db954; color: white; }
+        .btn-red { background: transparent; border: 1px solid var(--red); color: var(--red); }
+        .list-item { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #1a1a1a; align-items: center; font-size: 14px; }
+        .total-box { color: var(--gold); font-size: 20px; font-weight: bold; text-align: center; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>HARKI PHONE</h1>
+        <div style="font-size: 12px; color: #666;">X3[X3X*[Y[ Z)X'X1Z/[
+[ZY[</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">p Y1Z)[ Y
+ Z
+X'Z)Z)X1X/Y
+[[  X&[Z)X3X3X'X1X'X*</div>
+        <select id="service-name">
+            <option>Z
+X'Z)Z)X1X/Y
+[ X4X'X4[</option>
+            <option>X4[X-Y
+  Z)[
+X(Z5</option>
+            <option>X/X1X9 (X,X'Y)</option>
+            <option>X([X1Z/[ Y[
+X(X'[Y</option>
+            <option>Z/[
+Z[Y
+[ Y>X'X*X1[</option>
+        </select>
+        <input type="number" id="service-price" placeholder="Y
+X1X. X(Y
+X3[...">
+        <button class="btn-gold" onclick="addItem('service')">+ X2[X'X/Z)X1X/Y
+ X([
+ Y[X3X*</button>
+        <div id="service-list"></div>
+        <div class="total-box" id="service-total">Z)[
+: 0 IQD</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">p        <select id="card-name">
+            <option>Z)X'X1X*[ X&X'X3[X'</option>
+            <option>Z)X'X1X*[ Z)[
+Z[Z)</option>
+            <option>Fastlink</option>
+            <option>UC PUBG</option>
+        </select>
+        <input type="number" id="card-price" placeholder="Y
+X1X. X(Y
+X3[...">
+        <button class="btn-purple" onclick="addItem('card')">+ X2[X'X/Z)X1X/Y
+[ Z)X'X1X*</button>
+        <div id="card-list"></div>
+        <div class="total-box" id="card-total">Z)[
+: 0 IQD</div>
+    </div>
+
+    <div class="section">
+        <input type="number" id="electric-price" placeholder="X(Z[ Y>X'X1[[ Z)X'X1[X(X'...">
+        <button class="btn-green" onclick="addItem('electric')">+ X*[
+YX'X1Z)X1X/Y
+[ Z)X'X1[X(X'</button>
+        <div id="electric-list"></div>
+        <div class="total-box" id="electric-total">Z)[
+: 0 IQD</div>
+    </div>
+
+    <div class="section" style="border-color: var(--red);">
+        <div class="section-title" style="color: var(--red);">p        <input type="text" id="debt-name" placeholder="Y
+X'[ [X1X2X/X'X1...">
+        <input type="number" id="debt-price" placeholder="X(Z[ [X1X2...">
+        <button class="btn-red" onclick="addItem('debt')">b o8YY
